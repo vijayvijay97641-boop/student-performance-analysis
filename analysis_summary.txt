@@ -1,0 +1,43 @@
+STUDENT PERFORMANCE ANALYSIS
+============================
+
+Research question: Is higher weekly study time associated with higher final mathematics grade?
+
+original_sample_size: 395
+excluded_records: 0
+primary_sample_size: 395
+high_study_n: 92
+high_study_mean: 11.358695652173912
+high_study_sd: 4.807461055116765
+high_study_median: 12.0
+high_study_iqr: 5.25
+low_study_n: 303
+low_study_mean: 10.128712871287128
+low_study_sd: 4.479526715635488
+low_study_median: 10.0
+low_study_iqr: 5.0
+mean_difference: 1.2299827808867843
+ci_95_low: 0.1162352621787035
+ci_95_high: 2.3437302995948652
+welch_t_statistic: 2.183076583755266
+welch_p_value: 0.03066941387571465
+hedges_g: 0.26936208896234093
+adjusted_sample_size: 395
+adjusted_coefficient: 1.2855195899379361
+adjusted_ci_low: 0.25987363993465085
+adjusted_ci_high: 2.3111655399412214
+adjusted_p_value: 0.014162053568583074
+adjusted_r_squared: 0.16841978708263794
+mann_whitney_u: 16560.5
+mann_whitney_p_value: 0.006046617554434771
+ordinal_studytime_coefficient: 0.49416937264853095
+ordinal_studytime_p_value: 0.06896878610660959
+absence_99th_percentile: 38.120000000000005
+trimmed_sample_size: 391
+trimmed_mean_difference: 1.2259706959706964
+trimmed_welch_p_value: 0.03303054352638812
+
+Interpretation:
+The primary Welch test detected a statistically significant difference between study-time groups.
+
+This observational analysis does not establish causation.

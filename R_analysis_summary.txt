@@ -1,0 +1,24 @@
+
+Call:
+lm(formula = G3 ~ high_study + age + sex + failures + absences, 
+    data = data)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-13.0846  -1.9288   0.2377   2.9754   9.0444 
+
+Coefficients:
+            Estimate Std. Error t value Pr(>|t|)    
+(Intercept) 15.48191    2.87700   5.381 1.28e-07 ***
+high_study   1.28552    0.52167   2.464  0.01416 *  
+age         -0.33702    0.17391  -1.938  0.05337 .  
+sexM         1.37244    0.43783   3.135  0.00185 ** 
+failures    -2.06990    0.29622  -6.988 1.22e-11 ***
+absences     0.05304    0.02711   1.957  0.05110 .  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 4.205 on 389 degrees of freedom
+Multiple R-squared:  0.1684,	Adjusted R-squared:  0.1577 
+F-statistic: 15.76 on 5 and 389 DF,  p-value: 3.901e-14
+
